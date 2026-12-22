@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>NOMBRE-APP</title></head>
+<body>
+<main id="app"></main>
+<footer id="sello">NOMBRE-APP v{{VERSION}} ({{COMMIT}}) · construido {{FECHA}}</footer>
+<script>
+const APP = {nombre: "NOMBRE-APP", version: "{{VERSION}}", commit: "{{COMMIT}}", esquema: 1};
+// Leer números aceptando coma o punto decimal; vacío = null (NO COMPROBADO), nunca 0.
+function num(txt) { if (txt == null || String(txt).trim() === "") return null; const v = Number(String(txt).trim().replace(",", ".")); return Number.isFinite(v) ? v : null; }
+/*APP*/
+</script>
+</body></html>
